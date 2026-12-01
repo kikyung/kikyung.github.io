@@ -6,6 +6,7 @@ categories:
 tags:
   - typescript
 series: "타입스크립트 정리"
+published: false
 ---
 ## 1. Pipe와 Compose란?
 

@@ -5,6 +5,7 @@ categories:
   - 개발
 tags:
   - VNC
+published: false
 ---
 > 집에 있는 맥북 원격으로 접속할때, RVNC Viewer
 > 특히 아이패드로도 접속가능하고, 잠자기 상태인데도 접근이 되었고 무선랜 환경에서도 잘 작동합니다.

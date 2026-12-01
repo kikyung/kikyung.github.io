@@ -8,6 +8,7 @@ tags:
   - venv
   - pip
 series: "파이썬 정리"
+published: false
 ---
 # 파이썬 설치 및 기초
 
