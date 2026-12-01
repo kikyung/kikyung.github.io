@@ -30,6 +30,10 @@ package-lock.json
 .claude/skills/tistory-blogger
 CLAUDE.md
 
+# Superpowers (spec/plan docs and workspace)
+docs/superpowers
+.superpowers
+
 # Misc
 _sass/vendors
 assets/js/dist
