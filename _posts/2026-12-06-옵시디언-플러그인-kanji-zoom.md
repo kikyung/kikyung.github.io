@@ -21,7 +21,7 @@ tags:
 
 - 한자 확대와 함께 사전 뜻풀이도 볼 수 있습니다.
 - 옵시디언 커뮤니티 플러그인에 등록했습니다.
-- 링크: https://community.obsidian.md/plugins/kanji-zoom
+- 링크: [https://community.obsidian.md/plugins/kanji-zoom](https://community.obsidian.md/plugins/kanji-zoom)
 
 내가 불편해서 만든 거라 잘 쓰고 있지만, 같은 고민을 하는 분들이 얼마나 될까 싶긴 했음.
 
